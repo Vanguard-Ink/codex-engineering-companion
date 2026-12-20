@@ -1,4 +1,4 @@
-# Delegation economics worksheet — blank copy
+# Delegation economics worksheet - blank copy
 
 ## Evidence type
 

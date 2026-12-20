@@ -1,4 +1,4 @@
-# Maturity assessment — blank copy
+# Maturity assessment - blank copy
 
 ## Scope / artifact
 

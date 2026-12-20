@@ -1,4 +1,4 @@
-# Context packet — blank copy
+# Context packet - blank copy
 
 ## Task / root
 

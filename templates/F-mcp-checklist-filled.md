@@ -1,4 +1,4 @@
-# MCP integration checklist — filled example
+# MCP integration checklist - filled example
 
 Proposed tool: read-only documentation retrieval for an overdue task; not configured or executed in this edition.
 Data classification: public vendor documentation only; no sessions, private tasks or credentials.

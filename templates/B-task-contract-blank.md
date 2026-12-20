@@ -1,4 +1,4 @@
-# Task contract — blank copy
+# Task contract - blank copy
 
 ## Objective
 

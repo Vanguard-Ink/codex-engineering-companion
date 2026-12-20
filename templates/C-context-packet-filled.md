@@ -1,4 +1,4 @@
-# Context packet — filled example
+# Context packet - filled example
 
 Task: overdue filter requested by B contract.
 Authority: B semantics govern the new change. Existing code governs observed starting behavior. Documentation snippets must identify their date/surface.

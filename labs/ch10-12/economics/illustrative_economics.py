@@ -1,4 +1,4 @@
-"""Reproduce Chapters 10–11 arithmetic; this is not an agent benchmark.
+"""Reproduce Chapters 10-11 arithmetic; this is not an agent benchmark.
 
 Run from any directory with Python 3.10 or later. The output labels fabricated
 teaching inputs separately from the existing Northstar execution record.

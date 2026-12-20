@@ -1,4 +1,4 @@
-# MCP integration checklist — blank copy
+# MCP integration checklist - blank copy
 
 ## Server identity / publisher / version
 

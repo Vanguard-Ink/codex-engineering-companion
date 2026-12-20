@@ -6,6 +6,6 @@ The 2026-10-03 npm audit on copied historical locks identified four moderate aff
 
 The release package excludes node_modules, dist, generated SQLite files, temporary local evidence, raw authoring JSONL/stderr and credentials. Selected historical records retain original dates/configuration; invocation is clearly labeled a derivative with only author-local paths redacted. The raw original's SHA256 remains in provenance. No account/API credentials or model calls belong in default setup, replay or CI.
 
-Open publisher gates: public repository account/name/visibility; approved code/documentation license; final edition date and release/tag; acceptance of reader/manuscript mapping. Hosted CI has not run simply because replay.yml exists. A local release commit/tag/archive may be prepared for review, but no remote publication is performed.
+Final remote release and hosted CI are reserved for the publication stage. The local edition uses MIT and the v2.0 tag is reserved.
 
 Browser smoke runs separately and records its source hashes, Chrome/Chromium version, nine checks and seven screenshots. Injected loading/error/empty responses are deterministic teaching tests. They neither prove a historical browser run nor certify production reliability.

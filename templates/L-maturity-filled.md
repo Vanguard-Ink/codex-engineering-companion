@@ -1,4 +1,4 @@
-# Maturity assessment — filled example
+# Maturity assessment - filled example
 
 Scope: local Northstar teaching edition, not an organization-wide maturity certification.
 Implemented: fixture session/org isolation; explicit external acceptance; versioned source and lockfiles; deterministic local audit/outbox lessons.

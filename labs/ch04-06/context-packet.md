@@ -1,6 +1,6 @@
-# Context packet — frozen Northstar baseline
+# Context packet - frozen Northstar baseline
 
-Observed 2026-09-07. Paths below are relative to this edition repository root. Exact file hashes are in artifacts/ch04-06-results.json.
+Observed 2026-09-07. Paths below are relative to this edition repository root. Exact file hashes are in artifacts/ch04-06-*/result.json.
 
 Current behavior: northstar/src/app.ts checks a session and organization membership before listing organization tasks. It has no overdue query implementation. The successful Chapter 3 candidate is a different artifact; do not confuse it with this frozen baseline.
 Data representation and injected clock: northstar/src/db.ts and src/app.ts.

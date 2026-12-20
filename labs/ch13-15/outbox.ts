@@ -1,4 +1,4 @@
-import { DatabaseSync } from 'node:sqlite';
+import { DatabaseSync } from '../../runtime/sqlite.mjs';
 import { createHash } from 'node:crypto';
 import type { AuditEvent } from './access-audit.ts';
 

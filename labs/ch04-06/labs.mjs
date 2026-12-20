@@ -26,6 +26,7 @@ const files=['README.md','package.json','src/app.ts','src/db.ts','src/main.tsx',
 const provenance=files.map(f=>{const p=path.join(root,'northstar',f);return {path:path.relative(root,p),sha256:crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex')};});
 const report={kind:'deterministic authored teaching fixtures; no new model experiment',node:process.version,selected,brokenConflicts:conflicts(broken),repairedConflicts:conflicts(repaired),provenance};
 fs.mkdirSync(path.join(root,'artifacts'),{recursive:true});
-fs.writeFileSync(path.join(root,'artifacts','ch04-06-results.json'),JSON.stringify(report,null,2));
+const output=fs.mkdtempSync(path.join(root,'artifacts','ch04-06-'));
+fs.writeFileSync(path.join(output,'result.json'),JSON.stringify(report,null,2));
 
 console.log(JSON.stringify(report,null,2));

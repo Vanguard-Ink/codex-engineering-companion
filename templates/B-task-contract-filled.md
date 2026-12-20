@@ -1,4 +1,4 @@
-# Task contract — filled example
+# Task contract - filled example
 
 Objective: add optional overdue filtering to the existing task list.
 Starting state: northstar/src/app.ts lists all seven organization-owned tasks; overdue query is not implemented.

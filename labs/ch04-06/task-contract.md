@@ -1,4 +1,4 @@
-# Northstar overdue view — authored teaching contract
+# Northstar overdue view - authored teaching contract
 
 Objective: add an optional overdue view to the existing list.
 Context: frozen baseline under northstar; desired behavior below differs from its current unfiltered query. See context-packet.md.

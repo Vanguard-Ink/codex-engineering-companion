@@ -1,6 +1,6 @@
 Implemented in this checkout:
 
-- “Overdue only” checkbox with loading, error, and empty states.
+- "Overdue only" checkbox with loading, error, and empty states.
 - `overdue=true` filters unfinished tasks with past deadlines in active projects within the authorized organization.
 - Omitted or `false` preserves the full list; invalid/repeated values return 400.
 - Added 19 regression tests; authentication unchanged.

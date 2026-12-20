@@ -1,0 +1,39 @@
+# Opt-in sample. Install only after reviewing project config and hooks.
+# Configure a protected codex-reviewed environment and approved SHA.
+name: Approved Codex inspection
+on:
+  workflow_dispatch:
+    inputs:
+      approved_sha:
+        description: Exact reviewed commit SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/main' && inputs.approved_sha == vars.APPROVED_CODEX_SHA
+    environment: codex-reviewed
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ inputs.approved_sha }}
+          persist-credentials: false
+      - name: Confirm approved immutable checkout
+        env:
+          APPROVED_SHA: ${{ inputs.approved_sha }}
+        run: |
+          [[ "$APPROVED_SHA" =~ ^[a-f0-9]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$APPROVED_SHA"
+          test -z "$(git status --porcelain)"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm install -g @openai/codex@0.179.0
+      - name: Inspect approved checkout
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          codex exec --trust --sandbox workspace-write \
+            "Inspect the task contract and report evidence."

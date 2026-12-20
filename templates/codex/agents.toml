@@ -1,0 +1,5 @@
+# Merge into the existing [agents] table.
+[agents]
+enabled = true
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "high"

@@ -1,0 +1,70 @@
+{
+  "now": "2026-09-06T12:00:00.000Z",
+  "organization": "org-a",
+  "cases": [
+    {
+      "id": "active",
+      "status": "open",
+      "archived": false,
+      "dueAt": "2026-09-05T12:00:00.000Z",
+      "orgId": "org-a",
+      "expected": true
+    },
+    {
+      "id": "progress",
+      "status": "in_progress",
+      "archived": false,
+      "dueAt": "2026-09-06T11:59:59.999Z",
+      "orgId": "org-a",
+      "expected": true
+    },
+    {
+      "id": "equal",
+      "status": "open",
+      "archived": false,
+      "dueAt": "2026-09-06T12:00:00.000Z",
+      "orgId": "org-a",
+      "expected": false
+    },
+    {
+      "id": "future",
+      "status": "open",
+      "archived": false,
+      "dueAt": "2026-09-07T12:00:00.000Z",
+      "orgId": "org-a",
+      "expected": false
+    },
+    {
+      "id": "null",
+      "status": "open",
+      "archived": false,
+      "dueAt": null,
+      "orgId": "org-a",
+      "expected": false
+    },
+    {
+      "id": "done",
+      "status": "done",
+      "archived": false,
+      "dueAt": "2026-09-05T12:00:00.000Z",
+      "orgId": "org-a",
+      "expected": false
+    },
+    {
+      "id": "archived",
+      "status": "open",
+      "archived": true,
+      "dueAt": "2026-09-05T12:00:00.000Z",
+      "orgId": "org-a",
+      "expected": false
+    },
+    {
+      "id": "foreign",
+      "status": "open",
+      "archived": false,
+      "dueAt": "2026-09-05T12:00:00.000Z",
+      "orgId": "org-b",
+      "expected": false
+    }
+  ]
+}

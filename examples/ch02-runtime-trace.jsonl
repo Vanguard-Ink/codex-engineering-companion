@@ -1,0 +1,4 @@
+{"kind":"schematic","step":1,"event":"model_proposes","tool":"inspect","state":"pending"}
+{"kind":"schematic","step":2,"event":"permission","decision":"allowed","state":"authorized"}
+{"kind":"schematic","step":3,"event":"tool_result","status":"ok","state":"observed"}
+{"kind":"schematic","step":4,"event":"stop","state":"complete"}

@@ -1,9 +1,9 @@
 # Authoring tree to reader derivative
 
-| Preserved authoring source | Edition candidate path | Transformation |
+| Preserved authoring source | Reader path | Transformation |
 |---|---|---|
-| Companion/Northstar/northstar | northstar | Application source copied unchanged; reader-only dependency lock modernized/pinned; original baseline unchanged |
-| Companion/Northstar/experiments/candidate | experiments/candidate | Historical implementation source copied unchanged; reader-only dependency lock modernized/pinned |
+| Companion/Northstar/northstar | northstar | Application behavior retained; SQLite import adapter added; reader-only dependency lock modernized/pinned; original baseline unchanged |
+| Companion/Northstar/experiments/candidate | experiments/candidate | Historical implementation behavior retained; SQLite import adapter added; reader-only dependency lock modernized/pinned |
 | Companion/Northstar/verification | verification | External evaluator copied; standalone HTTP check added |
 | Companion/Northstar/examples | examples | Copy |
 | Companion/labs/ch04-06 | labs/ch04-06 | Obsolete companion/northstar lookup repaired to northstar; output goes to artifacts |

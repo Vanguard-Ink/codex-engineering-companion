@@ -1,11 +1,15 @@
-# 1.0.0-rc.1 — local review candidate, 2026-10-03
+# Editorial Version 2.0, December 2026
 
-- Reader-root onboarding and explicit Chapter 3/4/12 workflows.
-- Original baseline/candidate application implementations preserved as distinct inputs; overdue acceptance uses an external eight-check evaluator.
-- Broken authoring-tree lab paths repaired in this derivative only; fresh local outputs isolated under artifacts.
-- Meaningful deterministic fail/repair/checkpoint exercise, 26 role/audit/outbox checks and economics sensitivity exercise.
-- Blank and filled B/C/F/G/K/L templates; complete authored context-investigator skill and optional explicitly account-dependent Codex guide.
-- Per-application pinned/audited reader dependency locks, separate Windows CI definition and optional browser smoke with retained screenshots.
-- Edition source manifest and public-readiness scan; raw historical authoring records preserved separately.
+First Edition, Revised Printing (Editorial Version 2.0, December 2026)
+Release tag: v2.0, reserved for final publication.
 
-Proposed local candidate tag: codex-engineering-edition-1-rc1-review2. Final public repository/license/edition/tag require publisher input. This candidate reports local correctness evidence only; no new model run, remote push, hosted CI or publication is asserted.
+- Fourteen chapter routes and three consolidated appendix references.
+- Preserved historical Northstar baseline and candidate identities,
+  independently checked against the frozen eight-test evaluator.
+- MIT license, updated reader paths, evidence schema and source manifest.
+- Opt-in Codex CLI 0.179.0 config, PascalCase hooks, agents, worktree,
+  cloud and MCP/OAuth examples, with trusted CI sample.
+- Offline chapter exercises and negative mutations; Chapter 14 contains
+  both transactional audit and outbox recovery cases.
+- CI matrix for Windows and Ubuntu on Node 20, 22 and 24.
+  Hosted execution and final tag publication remain pending.

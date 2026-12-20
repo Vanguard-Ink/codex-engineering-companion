@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { DatabaseSync, backup } from 'node:sqlite';
+import { DatabaseSync, backup } from '../../runtime/sqlite.mjs';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -14,8 +14,10 @@ const root = dirname(fileURLToPath(import.meta.url));
 const evidenceDir = join(root, '../../artifacts/case-labs');
 mkdirSync(evidenceDir, { recursive: true });
 const startedAt = new Date().toISOString();
-const runId = startedAt.replace(/[:.]/g, '-');
+const selection = process.argv[2];
+assert.ok(selection === undefined || ['status-audit', 'outbox'].includes(selection));
 const runDir = mkdtempSync(join(evidenceDir, 'run-'));
+const runId = runDir.split(/[\\/]/).at(-1)!;
 const rows: { chapter: number; name: string; passed: boolean; elapsed_ms: number; error?: string }[] = [];
 const observations: Record<string, unknown> = {};
 const baselinePaths = ['db.ts', 'app.ts'].map(name => join(root, '../../northstar/src', name));
@@ -48,6 +50,7 @@ function denial(db: DatabaseSync, code: number, overrides: object) {
   assert.equal(status(db), 'open'); assert.equal(audits(db), 0);
 }
 async function test(chapter: number, name: string, fn: () => void | Promise<void>) {
+  if (selection && (selection === 'status-audit') !== (chapter === 14)) return;
   const start = performance.now();
   try {
     await fn(); rows.push({ chapter, name, passed: true, elapsed_ms: performance.now() - start });
@@ -219,7 +222,9 @@ const evidence = {
   environment: { node: process.version, platform: process.platform, arch: process.arch,
     sqlite: process.versions.sqlite, executable: process.execPath },
   invocation: [process.execPath, ...process.argv.slice(1)],
-  status: rows.every(row => row.passed) ? 'PASS' : 'FAIL', counts, elapsed_ms: elapsedMs,
+  status: rows.every(row => row.passed) &&
+    rows.length === (selection === 'status-audit' ? 15 : selection === 'outbox' ? 11 : 26)
+    ? 'PASS' : 'FAIL', counts, elapsed_ms: elapsedMs,
   human_attention_seconds: null, model_tokens: null, monetary_cost: null,
   model_experiment: false, external_network: false, tests: rows, observations,
   source_hashes: Object.fromEntries(['access-audit.ts','outbox.ts','run-labs.ts'].map(name => [name, digest(join(root,name))])),
@@ -230,8 +235,8 @@ const evidence = {
     'Reopen recovery uses connection close/reopen, not actual process termination.',
     'Wall time is one correctness run, not a benchmark or human labor measure.'],
 };
-const filename = join(evidenceDir, `${runId}.json`);
+const filename = join(runDir, 'result.json');
 writeFileSync(filename, JSON.stringify(evidence, null, 2) + '\n');
-writeFileSync(join(evidenceDir, `${runId}.log`), rows.map(row => `${row.passed ? 'PASS' : 'FAIL'} CH${row.chapter} ${row.name}${row.error ? ': ' + row.error : ''}`).join('\n') + '\n');
+writeFileSync(join(runDir, 'result.log'), rows.map(row => `${row.passed ? 'PASS' : 'FAIL'} CH${row.chapter} ${row.name}${row.error ? ': ' + row.error : ''}`).join('\n') + '\n');
 console.log(JSON.stringify({ status: evidence.status, counts, elapsed_ms: elapsedMs, evidence: filename }));
 if (evidence.status !== 'PASS') process.exitCode = 1;

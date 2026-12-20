@@ -1,4 +1,4 @@
-# Appendix C — AGENTS.md patterns: blank copy
+# Appendix C - AGENTS.md patterns: blank copy
 
 ```markdown
 # [Project] task instructions

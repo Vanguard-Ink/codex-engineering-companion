@@ -1,4 +1,4 @@
-# Evaluation and evidence record — blank copy
+# Evaluation and evidence record - blank copy
 
 ## Record type / run ID
 

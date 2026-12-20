@@ -1,0 +1,25 @@
+[mcp_servers.offline]
+command = "node"
+args = ["templates/codex/mcp-server.mjs"]
+enabled_tools = ["inspect_task"]
+startup_timeout_sec = 10
+tool_timeout_sec = 10
+
+# Optional HTTP documentation server.
+[mcp_servers.openaiDeveloperDocs]
+url = "https://developers.openai.com/mcp"
+enabled = false
+enabled_tools = ["search_openai_docs"]
+startup_timeout_sec = 10
+tool_timeout_sec = 30
+
+# Replace the reserved placeholder only with an approved OAuth server.
+# Enable after confirming its resource, scopes and read-only tools.
+[mcp_servers.controlledOAuth]
+url = "https://example.invalid/mcp"
+enabled = false
+enabled_tools = ["inspect_task"]
+scopes = ["read"]
+oauth_resource = "https://example.invalid/mcp"
+startup_timeout_sec = 10
+tool_timeout_sec = 30

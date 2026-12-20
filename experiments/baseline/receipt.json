@@ -1,0 +1,25 @@
+{
+  "kind": "historical baseline identity and expected independent replay",
+  "commit": "168ef282017008782e6f67b3a79ce68b42b14daf",
+  "historical_tag": "codex-engineering-edition-1-rc1-review2",
+  "historical_result": "evidence/historical/result.json",
+  "expected_baseline_passed": 6,
+  "expected_total": 8,
+  "expected_candidate_passed": 8,
+  "evaluator_sha256": "b79666c8a783ec54dcc7c2841462c4965b0d61372a8ee2870208d94c1c217537",
+  "source_sha256": {
+    "src/app.ts": "6becd6076c81df388e749d86b3690bcc48b876825fe62a74a7c28b3fff1ae69a",
+    "src/db.ts": "5bc7173f17ab1e5d5da585188d2d60649e1c6608ed36b24790391107678818d6",
+    "src/main.tsx": "0c3e5261f1b9ee884599ee17ab8ec567ff0379aac09eed03767b4da8e1dd411e",
+    "src/server.ts": "0d8f3a817cdc920fba9a98c6f8fe0e58b0b3c05d3ec4a21be908eedbc5bc5beb",
+    "src/style.css": "4b0e355fc610d73a172aafc176abcd67c806aea27183ba368b08b290799a740a"
+  },
+  "historical_record_sha256": {
+    "evidence/historical/final-message.txt": "181fee81b4cb2fcd8092dfae646fedf6804cf49ebbbfa2ce17e8ac87a9f200d2",
+    "evidence/historical/invocation.json": "4a2a127d34311ad22d2d805ba3411316364401a7ed2263190c630a2a64e95438",
+    "evidence/historical/preregistered-protocol.md": "7556d56a163e4b4d9a49827fd450ba95c42d7fa290dcd54f37584367783260e9",
+    "evidence/historical/prompt.txt": "4846af3ba8ef01622fdd142483769aa7074583a0ecaad786fb7474522f29de89",
+    "evidence/historical/provenance.json": "2231c047682b204a11ef15bacb498c0f40745500d213b21cf2592a3cf33652d0",
+    "evidence/historical/result.json": "3d1ad00a62a36079725c7742e804787246d3c1968b2db9a637ad8c60f42593e2"
+  }
+}

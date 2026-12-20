@@ -1,4 +1,4 @@
-import { DatabaseSync } from 'node:sqlite';
+import { DatabaseSync } from '../../runtime/sqlite.mjs';
 import { createHash, randomBytes } from 'node:crypto';
 
 export const FIXTURE_NOW = '2026-09-06T12:00:00.000Z';

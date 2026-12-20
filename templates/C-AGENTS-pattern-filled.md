@@ -1,4 +1,4 @@
-# Appendix C — AGENTS.md patterns: filled example
+# Appendix C - AGENTS.md patterns: filled example
 
 Place the contents below in a separately chosen task checkout's AGENTS.md after reviewing inherited instructions. This is an authored example; no loading/execution claim.
 

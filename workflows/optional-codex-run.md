@@ -1,4 +1,4 @@
-# Optional new Codex run — account dependent
+# Optional new Codex run - account dependent
 
 The default offline replay does not call Codex. This optional route needs an installed CLI, authenticated account, intentional budget and a separate writable task checkout. No new model run was performed when producing this candidate. Historical `run-01` remains one separate 2026-09-06 execution.
 
@@ -22,9 +22,9 @@ Directory creation stops if that path already exists. Choose a new run path to p
 4. Save version, configuration, prompt hash and exit code. Review the actual diff before acceptance. Run the task checkout's typecheck/test/build, then run the edition's external evaluator with candidate-installed tsx and an absolute checkout path:
 
 ```powershell
-node experiments/candidate/node_modules/tsx/dist/cli.mjs verification/acceptance.ts "$taskCheckout" "$runDirectory/acceptance.json"
+node scripts/run-ts.mjs verification/acceptance.ts "$taskCheckout" "$runDirectory/acceptance.json"
 ```
 
 5. Compare results to B acceptance criteria, complete G eval record and retain failures honestly. Run browser interaction checks separately; do not infer UI quality from API checks. Do not edit the evaluator to match a candidate. Use the Git checkpoint/isolated checkout for rollback if the contract is violated.
 
-The sample above intentionally needs explicit paths, authentication and a human's decision to start a new run. It is never called by setup, verify, labs or CI. A public companion URL/license/tag remains pending publisher input.
+The sample above intentionally needs explicit paths, authentication and a human's decision to start a new run. It is never called by setup, verify, labs or CI. See templates/codex/README.md for CLI 0.179.0 opt-in examples.

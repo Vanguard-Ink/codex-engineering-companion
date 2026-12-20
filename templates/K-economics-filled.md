@@ -1,4 +1,4 @@
-# Delegation economics worksheet — filled example
+# Delegation economics worksheet - filled example
 
 Status: ILLUSTRATIVE_INPUTS_ONLY, not a measured saving or price quote.
 Assigned hourly labor value: USD 90 = USD 1.50/minute.

@@ -1,10 +1,18 @@
 {
-  "name": "codex-engineering-companion-edition-candidate",
-  "version": "1.0.0-rc.1",
+  "name": "codex-engineering-companion",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24 <25" },
-  "devDependencies": { "playwright": "1.62.1" },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || ^24.0.0"
+  },
+  "devDependencies": {
+    "@iarna/toml": "2.2.5",
+    "@types/node": "24.13.3",
+    "ajv": "8.20.0",
+    "playwright": "1.62.1",
+    "yaml": "2.9.1"
+  },
   "scripts": {
     "setup": "node scripts/setup.mjs",
     "verify": "node scripts/verify.mjs all",
@@ -12,8 +20,23 @@
     "workflow:ch04": "node scripts/verify.mjs ch04",
     "workflow:ch12": "node scripts/verify.mjs ch12",
     "labs": "node scripts/verify.mjs labs",
-    "evidence": "node scripts/verify.mjs evidence"
-    ,"browser:install": "playwright install chromium"
-    ,"browser:smoke": "node scripts/browser-smoke.mjs"
+    "evidence": "node scripts/verify.mjs evidence",
+    "browser:install": "playwright install chromium",
+    "browser:smoke": "node scripts/browser-smoke.mjs",
+    "test": "node scripts/verify.mjs all",
+    "ch01": "node scripts/verify.mjs ch01",
+    "ch02": "node scripts/verify.mjs ch02",
+    "ch05": "node scripts/verify.mjs ch05",
+    "ch06": "node scripts/verify.mjs ch06",
+    "ch07": "node scripts/verify.mjs ch07",
+    "ch08": "node scripts/verify.mjs ch08",
+    "ch09": "node scripts/verify.mjs ch09",
+    "ch10": "node scripts/verify.mjs ch10",
+    "ch11": "node scripts/verify.mjs ch11",
+    "ch13": "node scripts/verify.mjs ch13",
+    "ch14": "node scripts/verify.mjs ch14"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "12.4.1"
   }
 }

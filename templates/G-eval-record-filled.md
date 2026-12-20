@@ -1,4 +1,4 @@
-# Evaluation and evidence record — filled example
+# Evaluation and evidence record - filled example
 
 Record type: worked instructional example; attach the actual dated summary before calling this a run receipt.
 Input: preserved experiments/candidate, with evaluator verification/acceptance.ts outside its control.

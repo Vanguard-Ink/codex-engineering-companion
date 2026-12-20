@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
-import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
+import {mkdirSync,mkdtempSync,writeFileSync,readFileSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const dir=resolve(root,'artifacts/fail-repair');mkdirSync(dir,{recursive:true});
+const parent=resolve(root,'artifacts/fail-repair');
+mkdirSync(parent,{recursive:true});
+const dir=mkdtempSync(resolve(parent,'run-'));
 const now='2026-09-06T12:00:00.000Z';
 const fixtures=[
  {id:'active',status:'open',archived:false,due:'2026-09-05T12:00:00.000Z'},
