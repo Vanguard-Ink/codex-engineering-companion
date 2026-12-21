@@ -9,6 +9,8 @@ assert.deepEqual(workflow.jobs.verify.strategy.matrix.os, ['ubuntu-latest', 'win
 assert.doesNotMatch(offline, /secrets\.|codex exec|pull_request_target/);
 assert.match(trusted, /workflow_dispatch/);
 assert.match(trusted, /--trust/);
+const inspection = parse(trusted).jobs.inspect.steps.find(step => step.name === 'Inspect approved checkout');
+assert.deepEqual(inspection.env, { CODEX_API_KEY: '${{ secrets.OPENAI_API_KEY }}' });
 assert.doesNotMatch(trusted, /pull_request_target|dangerously-bypass/);
 function authorization({ reviewed, trusted, manual, credential }) {
   return Boolean(reviewed && trusted && manual && credential);

@@ -33,7 +33,7 @@ jobs:
       - run: npm install -g @openai/codex@0.179.0
       - name: Inspect approved checkout
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           codex exec --trust --sandbox workspace-write \
             "Inspect the task contract and report evidence."
